@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  min-height: 90vh;
+  background: url(./bg-top.svg) no-repeat top right;
+  background-color: whitesmoke;
+}
+.bottom{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+}
+.togg{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.switch{
+    width:40px;
+    height: 20px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient( 
+        hsl(237, 73%, 79%),
+         hsl(238, 63%, 64%)
+         );
+         position: relative;
+         cursor: pointer;
+}
+.circle{
+    width: 20px;
+    height: 20px;
+    background:white;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 20px;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    margin-top: 50px;  
+}
+.card{
+    width: 300px;
+    background:white;
+    padding: 30px;
+    text-align: center;
+    height: 370px;
+    border-radius: 10px;
+}
+.card h3{
+    color: hsl(233, 13%, 49%);
+    font-family: sans-serif;
+}
+.card h2{
+    font-size: 50px;
+    color:  hsl(232, 13%, 33%);
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+.card p:last-of-type{
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 25px;
+}
+.card p{
+    padding: 15px 0;
+    border-top: 1px solid lightgrey;
+    margin-top: 10px;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    color:  hsl(233, 13%, 49%);
+}
+.card button{
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background: linear-gradient( hsl(237, 73%, 79%), hsl(238, 63%, 64%));
+    color: white;
+    font-family: sans-serif;
+}
+.Professional{
+    background:  linear-gradient(
+        hsl(237, 73%, 79%), 
+        hsl(238, 63%, 64%) );
+        color: white;
+        height: 400px;
+        width: 300px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 10px;
+        padding: 40px;
+        border-radius: 10px; 
+}
+.Professional h3{
+   font-family: sans-serif;
+}
+.Professional h2{
+    font-size: 50px;
+    font-family: sans-serif;
+    color:white;
+    margin-top: -10px;
+}
+.Professional p{
+    padding: 10px 0;
+    border-top: 1px solid lightgrey;
+    margin-top: 10px;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+}
+.Professional p:last-of-type{
+    border-bottom: 1px solid #ddd;
+}
+.Professional button{
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background: white;
+    color: hsl(237, 63% 64%);
+    font-family: sans-serif;
+    margin-top: auto;
+    color: hsl(238, 63%, 64%);
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 70px;
+}
